@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(#d9c2ff, #b28dff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #f2e9ff;
+    width: 350px;
+    padding: 30px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #7a3cff;
+}
+
+.cute {
+    color: #9b6cff;
+    font-size: 18px;
+}
+
+.lampu {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.lampu.mati {
+    background: #cdb7f6;
+}
+
+.lampu.nyala {
+    background: #f7e96d;
+    box-shadow: 0 0 35px #ffe95c;
+}
+
+#status {
+    font-size: 16px;
+    margin-top: 5px;
+    color: #7a3cff;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(to right, #7a3cff, #b28dff);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.footer {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #7a3cff;
+}
